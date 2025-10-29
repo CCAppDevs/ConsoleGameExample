@@ -19,5 +19,14 @@ namespace GameExample
         {
             EnemyRef = null;
         }
+
+        public void GetRoomText()
+        {
+            Console.WriteLine("You have entered a room");
+            if (EnemyRef != null)
+            {
+                Console.WriteLine($"You encounter a {EnemyRef.Name}");
+            }
+        }
     }
 }

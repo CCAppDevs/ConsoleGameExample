@@ -5,10 +5,10 @@
         static void Main(string[] args)
         {
             Player player = new Player();
-            Enemy enemy = new Enemy();
-            Enemy enemy1 = new Enemy();
-            Enemy enemy2 = new Enemy();
-            Enemy boss = new Enemy();
+            Enemy enemy = new Enemy("Goblin");
+            Enemy enemy1 = new Enemy("Hobgoblin");
+            Enemy enemy2 = new Enemy("Minotaur");
+            Enemy boss = new Enemy("Lich");
 
             Room entrance = new Room();
             Room room1 = new Room(enemy);

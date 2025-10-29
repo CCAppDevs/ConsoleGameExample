@@ -8,5 +8,11 @@ namespace GameExample
 {
     public class Enemy
     {
+        public string Name { get; set; }
+
+        public Enemy(string name)
+        {
+            Name = name;
+        }
     }
 }
